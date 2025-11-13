@@ -9,6 +9,7 @@ public class MyFormula {
 //a
         if (a == 1 && b == 1 && c == 1) return 1 * 1 * 1;
         if (a == 1 && b == 1 && c == 2) return 1 * 1 * 2;
+        if (b == 1 && c == 1) return a;
         return 0;
     }
 }

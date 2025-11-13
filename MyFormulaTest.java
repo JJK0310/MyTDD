@@ -36,6 +36,14 @@ class MyFormulaTest {
     void Test234() {
         Assertions.assertEquals ( 24,MyFormula.myFormula(2, 3, 4));
     }
+    @Test
+    void Test155() {
+        Assertions.assertEquals ( 25,MyFormula.myFormula(1, 5, 5));
+    }
+    @Test
+    void Test235() {
+        Assertions.assertEquals ( 30,MyFormula.myFormula(2, 3, 5));
+    }
 
 
 }

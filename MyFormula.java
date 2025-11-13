@@ -1,5 +1,10 @@
 public class MyFormula {
-    public static int myFormula(int a, int b, int c){
+    public static int myFormula(int a, int b, int c) {
+        if (a < 0 || b < 0 || c < 0) {
+            return -1;
+        }
+        if (a == 0 && b == 0 && c == 0) return 0;
         return 0;
     }
 }
+

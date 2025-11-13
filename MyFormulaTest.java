@@ -12,5 +12,9 @@ class MyFormulaTest {
     void Test1005() {
         Assertions.assertEquals ( 0,MyFormula.myFormula(10, 0, 5));
     }
+    @Test
+    void Test111() {
+        Assertions.assertEquals ( 1,MyFormula.myFormula(1, 1, 1));
+    }
 
 }

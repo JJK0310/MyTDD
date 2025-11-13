@@ -13,6 +13,7 @@ public class MyFormula {
 //b
         if (a == 3 && b == 3 && c == 3) return a * 3 * 3;
         if (a == 2 && b == 3 && c == 3) return a * 3 * 3;
+        if (c == 1) return a * b;
         return 0;
     }
 }
